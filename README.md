@@ -24,7 +24,6 @@
 - [x] Каждый запрос логируется в JSON-формате
 - [x] Обязательные поля: request_id (UUID), method, endpoint, status_code, duration_ms, user_id, timestamp
 - [x] request_body для POST/PUT/DELETE (с маскировкой password)
-- [x] X-Request-Id в заголовке ответа
 
 ## 🚀 Запуск
 
