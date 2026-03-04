@@ -34,7 +34,3 @@ make generate
 
 # 2. Запустить систему
 docker compose up --build
-
-# 3. Протестировать
-./test_api.sh
-```
